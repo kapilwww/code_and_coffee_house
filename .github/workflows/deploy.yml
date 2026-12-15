@@ -1,0 +1,28 @@
+name : Cafe House CI
+
+on:
+  push:
+    branches:
+      -main
+
+  pull_request:
+    branches:
+      - main
+
+
+jobs:
+  build:
+    runs-on:ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        user: actions/checkout@v4
+
+      - name: List Project Files
+        run: |
+          pwd
+          ls -la
+          find . -maxdepth 2 -type f
+
+      - name: Build Sucess
+        run: echo "Cafe house code Download Sucessfully!"
