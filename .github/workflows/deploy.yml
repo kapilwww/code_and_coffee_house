@@ -3,11 +3,11 @@ name : Cafe House CI
 on:
   push:
     branches:
-      -main
+      - main
 
   pull_request:
     branches:
-      -main
+      - main
 
 
 jobs:
